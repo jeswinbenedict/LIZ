@@ -36,7 +36,7 @@ dependencies:
 
   # Reads Supabase's public auth settings so the sign-in sheet only offers
   # providers the project actually has enabled.
-  http: ^1.2.0
+  http: ^1.7.0
   # Fingerprints crash reports so repeats of one fault group together.
   crypto: ^3.0.8
   flutter_riverpod: ^3.5.0
