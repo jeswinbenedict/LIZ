@@ -1,0 +1,7 @@
+# Dependency vulnerability policy for scrapers/requirements.txt
+# (auto-loaded by osv-scanner in .github/workflows/ci.yml).
+
+[[IgnoredVulns]]
+id = "GHSA-rr9w-vmjp-9cg9"
+ignoreUntil = 2027-02-01
+reason = "Pillow 13.0.0 is the latest PyPI release (the upstream ImageMath fix is not yet published); scrapers only convert tool logos to WebP via Image.open/thumbnail/save and never invoke ImageMath."
